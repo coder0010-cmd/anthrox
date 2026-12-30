@@ -7,7 +7,7 @@ export const RESEARCH_DOMAINS: ResearchDomain[] = [
     title: 'Artificial Intelligence',
     summary: 'Multi-agent coordination, defensive AI guard layers, context-aware tooling, and human-in-the-loop oversight.',
     focusAreas: ['Agent Orchestration', 'Prompt & Output Safety', 'Local-First Inference', 'Context Routing'],
-    referenceConcept: 'SYNAPSE 18-agent defense roster (Entry · WAF · AI Guard · Auth)',
+    referenceConcept: 'Multi-agent defense architecture (3 primary agents · 18 subagents)',
     diagramType: 'neural',
   },
   {
@@ -92,11 +92,11 @@ export const ANNOUNCEMENTS: Announcement[] = [
     id: 'up-02',
     date: 'Dec 30, 2026',
     category: 'AI Network Update',
-    title: 'Cross-Identity Peer Memory Synced Across AXIOM, NEXORA, AERION & SYNAPSE',
+    title: 'Cross-Identity Peer Memory Synced Across AXIOM, NEXORA & AERION',
     summary:
-      'Public web deployments now share consistent identity context linking ORION (18 defensive subagents), AXIOM, SCAR (Phase 2 offline), and SYNAPSE Mission Control.',
+      'Public web deployments now share consistent identity context linking ORION (18 subagents), AXIOM, and SCAR (Phase 2 offline).',
     division: 'anthrox-ai',
-    link: 'https://coder0010-cmd.github.io/synapse/',
+    link: 'https://coder0010-cmd.github.io/nexora/',
     external: true,
   },
   {

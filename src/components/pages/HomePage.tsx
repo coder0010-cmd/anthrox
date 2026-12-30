@@ -21,7 +21,7 @@ export const HomePage: React.FC = () => {
     REAL_PROJECTS.find((p) => p.slug === 'aetheron'),
     REAL_PROJECTS.find((p) => p.slug === 'nexora'),
     REAL_PROJECTS.find((p) => p.slug === 'aerion'),
-    REAL_PROJECTS.find((p) => p.slug === 'synapse'),
+    REAL_PROJECTS.find((p) => p.slug === 'silicon-universe'),
     REAL_PROJECTS.find((p) => p.slug === 'quantum'),
     REAL_PROJECTS.find((p) => p.slug === 'helix'),
   ].filter(Boolean);

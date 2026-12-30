@@ -125,18 +125,7 @@ export const REAL_PROJECTS: RealProject[] = [
     repoUrl: 'https://github.com/coder0010-cmd/cosmos',
   },
 
-  // 04. ANTHROX AI
-  {
-    slug: 'synapse',
-    division: 'anthrox-ai',
-    code: 'AI-01',
-    name: 'SYNAPSE Mission Control',
-    status: 'Live',
-    summary: 'Independent cognitive intelligence & operations deck connecting ecosystem health monitoring, CI status, 18 defensive security subagents, ORION, and AXIOM.',
-    technologies: ['Python', 'FastAPI', 'TypeScript', 'React Flow', 'WebSockets'],
-    liveUrl: 'https://coder0010-cmd.github.io/synapse/',
-    repoUrl: 'https://github.com/coder0010-cmd/synapse',
-  },
+  // 04. ANTHROX AI (private infrastructure — no public repositories listed)
 
   // 05. ANTHROX LIFE SCIENCES
   {

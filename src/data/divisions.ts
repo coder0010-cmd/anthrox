@@ -86,19 +86,19 @@ export const DIVISIONS: Division[] = [
     summary:
       'Intelligent systems division housing ORION, AXIOM, SCAR — three primary agents — alongside eighteen defensive security subagents.',
     overview:
-      'ANTHROX AI coordinates the group’s established agent architecture. Its structure comprises three main agents — ORION, AXIOM, and SCAR — together with eighteen security subagents organized across entry, WAF, AI guard, and auth/supply defense layers inside SYNAPSE Mission Control.',
+      'ANTHROX AI coordinates the group’s established agent architecture. Its structure comprises three main agents — ORION, AXIOM, and SCAR — together with eighteen security subagents organized across defensive layers (internal orchestration infrastructure kept private).',
     mandate: [
       'Three Primary Agents (ORION · AXIOM · SCAR)',
       'Eighteen Security Subagents',
       'Context-Aware Engineering Assistance',
-      'On-Demand Mission Control via SYNAPSE',
+      'Private Defensive Orchestration',
     ],
     accent: '#16C784',
     status: 'Active Division',
     highlights: [
       { label: 'Main Agents', value: '3 (ORION · AXIOM · SCAR)' },
       { label: 'Subagents', value: '18 Defensive Subagents' },
-      { label: 'Orchestration Hub', value: 'SYNAPSE (On-Demand)' },
+      { label: 'Security Ops', value: 'Private Repository' },
     ],
     ecosystemAngle: 90,
     keyAgents: [
@@ -122,7 +122,7 @@ export const DIVISIONS: Division[] = [
       },
     ],
     subagentNote:
-      'Public roster documented inside SYNAPSE spans 18 defensive subagents across 4 layers: Entry (4), WAF (6), AI Guard (4), and Auth & Supply (4).',
+      '18 defensive security subagents organized across 4 layers: Entry (4), WAF (6), AI Guard (4), and Auth & Supply (4). Internal orchestration tooling is kept private.',
   },
   {
     id: 'life-sciences',
