@@ -1,0 +1,146 @@
+import type { Announcement, ResearchDomain } from '../types/anthrox';
+
+export const RESEARCH_DOMAINS: ResearchDomain[] = [
+  {
+    id: 'ai',
+    code: 'RS-01',
+    title: 'Artificial Intelligence',
+    summary: 'Multi-agent coordination, defensive AI guard layers, context-aware tooling, and human-in-the-loop oversight.',
+    focusAreas: ['Agent Orchestration', 'Prompt & Output Safety', 'Local-First Inference', 'Context Routing'],
+    referenceConcept: 'SYNAPSE 18-agent defense roster (Entry · WAF · AI Guard · Auth)',
+    diagramType: 'neural',
+  },
+  {
+    id: 'physics',
+    code: 'RS-02',
+    title: 'Physics',
+    summary: 'Classical mechanics, orbital integration, wave superposition, thermodynamics, and plasma confinement models.',
+    focusAreas: ['Velocity Verlet Integration', 'Lawson Criterion (D–T)', 'Harmonic Oscillators', 'Superposition'],
+    referenceConcept: 'a = −μr/|r|³  ·  E = ½v² − μ/r',
+    diagramType: 'orbit',
+  },
+  {
+    id: 'engineering',
+    code: 'RS-03',
+    title: 'Engineering',
+    summary: 'Mechanical transmissions, hydraulic fluid power, electric machines, and structural static equilibrium.',
+    focusAreas: ['Planetary Gearing', 'Synchronous Motors', 'Pascal Circuits', 'Cable-Stayed Equilibrium'],
+    referenceConcept: 'τ_out = η · i · τ_in  ·  P = τ · ω',
+    diagramType: 'lattice',
+  },
+  {
+    id: 'aerospace',
+    code: 'RS-04',
+    title: 'Aerospace',
+    summary: 'High-bypass turbofan cycles, supercritical wing aerodynamics, and ideal cryogenic rocket propulsion.',
+    focusAreas: ['Dual-Spool Brayton Cycle', 'Bypass Ratio Scaling', 'Mach Shock Weakening', 'de Laval Nozzles'],
+    referenceConcept: 'Δv = I_sp · g₀ · ln(m₀ / m_f)',
+    diagramType: 'wave',
+  },
+  {
+    id: 'computer-science',
+    code: 'RS-05',
+    title: 'Computer Science',
+    summary: 'Semiconductor microarchitecture, GPU execution pipelines, state-vector quantum simulation, and web graphics.',
+    focusAreas: ['AD102 GPU Hierarchy', 'CMOS Dynamic Power', 'GLSL Shader Rendering', 'State-Vector Algebra'],
+    referenceConcept: 'P_dyn = α · C · V² · f',
+    diagramType: 'circuit',
+  },
+  {
+    id: 'biology',
+    code: 'RS-06',
+    title: 'Biology',
+    summary: 'Double-helix nucleic acid structure, gene expression workflows, and open-data macro human anatomy.',
+    focusAreas: ['B-DNA Geometry', 'Transcription & Splicing', '64-Codon Translation', 'Anatomical Mesh Indexing'],
+    referenceConcept: 'Base-pair pitch: 3.4 nm / helical turn (≈ 10.5 bp)',
+    diagramType: 'helix',
+  },
+  {
+    id: 'biotechnology',
+    code: 'RS-07',
+    title: 'Biotechnology',
+    summary: 'Computational modeling of point mutations, molecular geometry exploration, and chemical reaction mechanisms.',
+    focusAreas: ['Mutation Simulation', '1s–4f Atomic Orbitals', 'Organic Pathways', 'Educational Chem Labs'],
+    referenceConcept: 'ΔG = ΔH − TΔS',
+    diagramType: 'helix',
+  },
+  {
+    id: 'neuroscience',
+    code: 'RS-08',
+    title: 'Neuroscience',
+    summary: 'Structural neuroanatomy across cerebral lobes, deep nuclei, ventricular CSF pathways, and cerebral vasculature.',
+    focusAreas: ['Cortical Lobes', 'Circle of Willis', 'Dural Sinuses', 'Local Behavioral Reflection'],
+    referenceConcept: 'Z-Anatomy / BodyParts3D reference dataset',
+    diagramType: 'neural',
+  },
+];
+
+// Strictly factual updates drawn directly from verified repository history — zero fabricated press news.
+export const ANNOUNCEMENTS: Announcement[] = [
+  {
+    id: 'up-01',
+    date: 'Dec 30, 2026',
+    category: 'Platform Release',
+    title: 'AETHERON Institute Launched with 3D Dark Matter Core & AXIOM AI',
+    summary:
+      'Standalone obsidian-emerald engineering institute deployed on GitHub Pages with 6 departments, 10 cutaway case studies, 10 real-time physics simulations, and full AXIOM integration.',
+    division: 'aetheron',
+    link: 'https://coder0010-cmd.github.io/aetheron/',
+    external: true,
+  },
+  {
+    id: 'up-02',
+    date: 'Dec 30, 2026',
+    category: 'AI Network Update',
+    title: 'Cross-Identity Peer Memory Synced Across AXIOM, NEXORA, AERION & SYNAPSE',
+    summary:
+      'Public web deployments now share consistent identity context linking ORION (18 defensive subagents), AXIOM, SCAR (Phase 2 offline), and SYNAPSE Mission Control.',
+    division: 'anthrox-ai',
+    link: 'https://coder0010-cmd.github.io/synapse/',
+    external: true,
+  },
+  {
+    id: 'up-03',
+    date: 'Dec 30, 2026',
+    category: 'Performance Upgrade',
+    title: 'NEXORA Upgraded with Full-Bleed GLSL 3D Semiconductor Core',
+    summary:
+      'Replaced the legacy boxed hero chip with a custom-shader 4-layer exploded semiconductor core and removed continuous background blur overhead for smoother scrolling.',
+    division: 'nexora',
+    link: 'https://coder0010-cmd.github.io/nexora/',
+    external: true,
+  },
+  {
+    id: 'up-04',
+    date: 'Dec 30, 2026',
+    category: 'Aerospace Lab',
+    title: 'PROJECT AERION Deployed & Linked Inside NEXORA',
+    summary:
+      'Interactive 3D high-bypass two-spool turbofan propulsion lab published independently on GitHub Pages with cutaway/exploded views and integrated AXIOM inspection.',
+    division: 'aetheron',
+    link: 'https://coder0010-cmd.github.io/aerion/',
+    external: true,
+  },
+  {
+    id: 'up-05',
+    date: 'Dec 29, 2026',
+    category: 'Scientific Labs',
+    title: 'A.T.L.A.S., QUANTUM, ALCHEMY & VITALIS Public Releases',
+    summary:
+      'Four independent 3D scientific platforms published to GitHub Pages covering human anatomy, state-vector quantum computing, chemistry mechanisms, and cardio/neuro anatomy.',
+    division: 'life-sciences',
+    link: 'https://github.com/coder0010-cmd',
+    external: true,
+  },
+  {
+    id: 'up-06',
+    date: 'Dec 24, 2026',
+    category: 'Desktop Tooling',
+    title: 'Project Mirror Local-First Desktop Repository Published',
+    summary:
+      'Open desktop repository using Tauri 2, React, Rust, and SQLite optimized for 4 GB RAM Linux systems (repository release; no public web hosting).',
+    division: 'human-studies',
+    link: 'https://github.com/coder0010-cmd/project-mirror',
+    external: true,
+  },
+];

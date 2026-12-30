@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #030504;
+  --color-abyss: #070b09;
+  --color-surface: #0b100d;
+  --color-emerald: #16c784;
+  --color-emerald-soft: #55e6a5;
+  --color-alabaster: #f1f5f2;
+  --color-sage: #929d96;
+
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #030504;
+    color: #f1f5f2;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100svh;
+    background-color: #030504;
+    color: #f1f5f2;
+    overflow-x: clip;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  *:focus-visible {
+    outline: 1.5px solid #16c784;
+    outline-offset: 2px;
+  }
+}
+
+.ax-card {
+  background: linear-gradient(180deg, rgba(11, 16, 13, 0.94) 0%, rgba(7, 11, 9, 0.98) 100%);
+  border: 1px solid rgba(241, 245, 242, 0.08);
+  transition: border-color 260ms ease, transform 260ms ease;
+}
+
+.ax-card:hover {
+  border-color: rgba(22, 199, 132, 0.38);
+}
+
+.ax-luminous-rule {
+  background: linear-gradient(
+    90deg,
+    rgba(22, 199, 132, 0) 0%,
+    rgba(22, 199, 132, 0.55) 50%,
+    rgba(22, 199, 132, 0) 100%
+  );
+}
+
+.ax-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(22, 199, 132, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 199, 132, 0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #030504;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(146, 157, 150, 0.22);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 199, 132, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
