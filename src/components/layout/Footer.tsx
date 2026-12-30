@@ -1,11 +1,23 @@
 import React, { useState } from 'react';
-import { X } from 'lucide-react';
+import { ArrowUpRight, Sparkles, X } from 'lucide-react';
 import { useRouter } from '../../context/RouterContext';
 import { DIVISIONS } from '../../data/divisions';
 import { AnthroxMark } from '../brand/AnthroxLogo';
 
+const ECOSYSTEM_LINKS = [
+  { label: 'NEXORA', href: 'https://coder0010-cmd.github.io/nexora/' },
+  { label: 'AETHERON', href: 'https://coder0010-cmd.github.io/aetheron/' },
+  { label: 'AERION', href: 'https://coder0010-cmd.github.io/aerion/' },
+  { label: 'HELIX Bio-AI', href: 'https://coder0010-cmd.github.io/helix/' },
+  { label: 'A.T.L.A.S.', href: 'https://coder0010-cmd.github.io/atlas/' },
+  { label: 'VITALIS', href: 'https://coder0010-cmd.github.io/vitalis/' },
+  { label: 'QUANTUM', href: 'https://coder0010-cmd.github.io/quantum/' },
+  { label: 'ALCHEMY', href: 'https://coder0010-cmd.github.io/alchemy/' },
+  { label: 'Portfolio', href: 'https://coder0010-cmd.github.io/abhishek-jha-portfolio/' },
+];
+
 export const Footer: React.FC = () => {
-  const { navigate } = useRouter();
+  const { navigate, openAxiom } = useRouter();
   const [legalTab, setLegalTab] = useState<'privacy' | 'terms' | null>(null);
 
   return (
@@ -30,17 +42,25 @@ export const Footer: React.FC = () => {
               </p>
               <p className="max-w-sm text-[13px] leading-relaxed text-[#929D96]">
                 Parent organisation connecting six independent divisions spanning software,
-                communication, engineering, artificial intelligence, life sciences, and human
-                studies.
+                communication, engineering, artificial intelligence (AXIOM live · ORION,
+                SYNAPSE &amp; SOVEREIGN private), life sciences, and human studies.
               </p>
+              <button
+                type="button"
+                onClick={() => openAxiom()}
+                className="inline-flex items-center gap-1.5 rounded-sm border border-[#16C784]/45 bg-[#16C784]/10 px-3 py-1.5 font-mono text-[10.5px] tracking-[0.14em] text-[#55E6A5] uppercase transition-colors hover:bg-[#16C784] hover:text-[#030504]"
+              >
+                <Sparkles className="h-3 w-3" />
+                <span>Launch AXIOM Console</span>
+              </button>
             </div>
 
             {/* Divisions */}
-            <div className="space-y-3 lg:col-span-4">
+            <div className="space-y-3 lg:col-span-3">
               <h3 className="font-mono text-[10px] tracking-[0.2em] text-[#F1F5F2] uppercase">
                 Divisions
               </h3>
-              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <ul className="space-y-2">
                 {DIVISIONS.map((d) => (
                   <li key={d.id}>
                     <button
@@ -58,10 +78,32 @@ export const Footer: React.FC = () => {
               </ul>
             </div>
 
-            {/* Navigation */}
+            {/* Live Ecosystem */}
+            <div className="space-y-3 lg:col-span-3">
+              <h3 className="font-mono text-[10px] tracking-[0.2em] text-[#F1F5F2] uppercase">
+                Live Ecosystem
+              </h3>
+              <ul className="grid grid-cols-2 gap-x-4 gap-y-2">
+                {ECOSYSTEM_LINKS.map((item) => (
+                  <li key={item.label}>
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-1 text-[13px] text-[#929D96] transition-colors hover:text-[#55E6A5]"
+                    >
+                      <span>{item.label}</span>
+                      <ArrowUpRight className="h-3 w-3 opacity-50 transition-opacity group-hover:opacity-100" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Group & Legal */}
             <div className="space-y-3 lg:col-span-2">
               <h3 className="font-mono text-[10px] tracking-[0.2em] text-[#F1F5F2] uppercase">
-                Group
+                Group &amp; Legal
               </h3>
               <ul className="space-y-2">
                 {[
@@ -81,15 +123,6 @@ export const Footer: React.FC = () => {
                     </button>
                   </li>
                 ))}
-              </ul>
-            </div>
-
-            {/* Legal & Contact */}
-            <div className="space-y-3 lg:col-span-2">
-              <h3 className="font-mono text-[10px] tracking-[0.2em] text-[#F1F5F2] uppercase">
-                Legal
-              </h3>
-              <ul className="space-y-2">
                 <li>
                   <button
                     type="button"
@@ -115,7 +148,7 @@ export const Footer: React.FC = () => {
                     rel="noopener noreferrer"
                     className="text-[13px] text-[#929D96] transition-colors hover:text-[#55E6A5]"
                   >
-                    GitHub Organization
+                    GitHub (@coder0010-cmd)
                   </a>
                 </li>
               </ul>
@@ -123,8 +156,8 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-[#F1F5F2]/8 pt-6 font-mono text-[11px] text-[#929D96] sm:flex-row sm:items-center">
-            <span>© 2026 ANTHROX Global Technology &amp; Innovation Group</span>
-            <span>Founded by Abhishek Jha</span>
+            <span>© 2026 ANTHROX Global Technology &amp; Innovation Group · AXIOM Integrated</span>
+            <span>Founded by Abhishek Jha · Updated Dec 2026</span>
           </div>
         </div>
       </footer>

@@ -21,12 +21,19 @@ function parseHash(raw: string): ParsedRoute {
 interface RouterValue {
   route: ParsedRoute;
   navigate: (to: string) => void;
+  axiomOpen: boolean;
+  setAxiomOpen: (open: boolean) => void;
+  axiomInitialPrompt: string | null;
+  openAxiom: (initialPrompt?: string) => void;
+  clearAxiomPrompt: () => void;
 }
 
 const RouterContext = createContext<RouterValue | null>(null);
 
 export const RouterProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [route, setRoute] = useState<ParsedRoute>(() => parseHash(window.location.hash));
+  const [axiomOpen, setAxiomOpen] = useState(false);
+  const [axiomInitialPrompt, setAxiomInitialPrompt] = useState<string | null>(null);
 
   useEffect(() => {
     const onHash = () => setRoute(parseHash(window.location.hash));
@@ -42,7 +49,17 @@ export const RouterProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
-  const value = useMemo(() => ({ route, navigate }), [route, navigate]);
+  const openAxiom = useCallback((initialPrompt?: string) => {
+    if (initialPrompt) setAxiomInitialPrompt(initialPrompt);
+    setAxiomOpen(true);
+  }, []);
+
+  const clearAxiomPrompt = useCallback(() => setAxiomInitialPrompt(null), []);
+
+  const value = useMemo(
+    () => ({ route, navigate, axiomOpen, setAxiomOpen, axiomInitialPrompt, openAxiom, clearAxiomPrompt }),
+    [route, navigate, axiomOpen, axiomInitialPrompt, openAxiom, clearAxiomPrompt],
+  );
   return <RouterContext.Provider value={value}>{children}</RouterContext.Provider>;
 };
 

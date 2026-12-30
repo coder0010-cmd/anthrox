@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { RouterProvider, useRouter } from './context/RouterContext';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
+import { AxiomConsoleModal } from './components/axiom/AxiomConsoleModal';
 import { HomePage } from './components/pages/HomePage';
 import { AboutPage } from './components/pages/AboutPage';
 import { DivisionsPage } from './components/pages/DivisionsPage';
@@ -51,6 +52,7 @@ const AppRouter: React.FC = () => {
         </AnimatePresence>
       </main>
       <Footer />
+      <AxiomConsoleModal />
     </div>
   );
 };

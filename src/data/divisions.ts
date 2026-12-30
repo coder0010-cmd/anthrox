@@ -111,8 +111,8 @@ export const DIVISIONS: Division[] = [
       {
         name: 'AXIOM',
         fullForm: 'Advanced eXecutive Intelligence & Operational Management',
-        status: 'Active (NEXORA / AETHERON / AERION)',
-        note: 'Context-aware engineering & UI assistant integrated across the live scientific labs.',
+        status: 'Active (ANTHROX / NEXORA / AETHERON / AERION)',
+        note: 'Context-aware engineering & UI assistant integrated across ANTHROX, NEXORA, AETHERON, AERION, ATLAS, QUANTUM, ALCHEMY, and VITALIS.',
       },
       {
         name: 'SCAR',

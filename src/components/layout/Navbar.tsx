@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronDown, Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, Sparkles, X } from 'lucide-react';
 import { useRouter } from '../../context/RouterContext';
 import { DIVISIONS } from '../../data/divisions';
 import { AnthroxMark } from '../brand/AnthroxLogo';
@@ -15,7 +15,7 @@ const LINKS = [
 ];
 
 export const Navbar: React.FC = () => {
-  const { route, navigate } = useRouter();
+  const { route, navigate, openAxiom } = useRouter();
   const [scrolled, setScrolled] = useState(false);
   const [openDrop, setOpenDrop] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -149,11 +149,20 @@ export const Navbar: React.FC = () => {
         </nav>
 
         {/* Action */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => openAxiom()}
+            className="hidden items-center gap-1.5 rounded-sm border border-[#16C784]/55 bg-[#16C784]/12 px-3 py-1.5 font-mono text-[11px] tracking-[0.14em] text-[#55E6A5] uppercase transition-colors hover:bg-[#16C784] hover:text-[#030504] sm:inline-flex"
+          >
+            <Sparkles className="h-3 w-3" />
+            <span>AXIOM</span>
+          </button>
+
           <button
             type="button"
             onClick={() => go('/divisions')}
-            className="hidden rounded-sm border border-[#16C784]/45 bg-[#070B09] px-3.5 py-1.5 font-mono text-[11px] tracking-[0.14em] text-[#55E6A5] uppercase transition-colors hover:bg-[#16C784] hover:text-[#030504] sm:inline-flex"
+            className="hidden rounded-sm border border-[#F1F5F2]/16 bg-[#070B09] px-3.5 py-1.5 font-mono text-[11px] tracking-[0.14em] text-[#F1F5F2] uppercase transition-colors hover:border-[#16C784]/55 hover:text-[#55E6A5] md:inline-flex"
           >
             Ecosystem
           </button>
